@@ -2,6 +2,10 @@
 
 Personal portfolio website for **Karthick S**, a Python Full Stack Developer, built with **React** and **Vite**.
 
+## Live Demo
+
+- **Live Portfolio:** [https://karthick-portfolio-4r7qeu3oh-smkarthi2003-3424.vercel.app/](https://karthick-portfolio-4r7qeu3oh-smkarthi2003-3424.vercel.app/)
+
 ## Features
 
 - **Responsive Single-Page Layout** with sections for Home, About, Skills, Experience, Selected Projects, and Contact
@@ -14,6 +18,7 @@ Personal portfolio website for **Karthick S**, a Python Full Stack Developer, bu
 
 - **Frontend:** React, JavaScript (ES Modules), HTML5, CSS3
 - **Build Tool:** Vite (`@vitejs/plugin-react`)
+- **Hosting:** Vercel
 - **Typography:** Manrope & DM Mono (Google Fonts)
 
 ## Project Structure
@@ -29,7 +34,8 @@ karthick-portfolio/
 │   └── main.jsx
 ├── index.html
 ├── package.json
-└── package-lock.json
+├── package-lock.json
+└── vercel.json
 ```
 
 ## Portfolio Highlights
